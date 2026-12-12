@@ -1,20 +1,222 @@
----
-# Feel free to add content and custom Front Matter to this file.
-# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Newlin Anto Marian C | Data Engineer | Python, SQL, PySpark, AWS, Snowflake, dbt</title>
+<meta name="description" content="Newlin Anto Marian C is an entry-level Data Engineer and 2026 B.Tech Information Technology graduate. He builds ETL/ELT pipelines with Python, SQL, PySpark, Hadoop, AWS, Snowflake and dbt.">
+<link rel="canonical" href="https://newlin-anto.github.io/">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="profile"><meta property="og:title" content="Newlin Anto Marian C | Data Engineer">
+<meta property="og:description" content="Data pipelines built end to end: Python, PySpark, AWS, Snowflake and dbt. Projects, code and resume.">
+<meta property="og:url" content="https://newlin-anto.github.io/"><meta name="twitter:card" content="summary">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Newlin Anto Marian C","url":"https://newlin-anto.github.io/","jobTitle":"Data Engineer","alumniOf":"St. Xavier's Catholic College of Engineering","knowsAbout":["Data Engineering","ETL","PySpark","AWS","Snowflake","dbt"],"sameAs":["https://www.linkedin.com/in/new-lin","https://github.com/Newlin-Anto"]}</script>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛠️</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6f9;--sf:#fff;--ink:#0f1b26;--mute:#566574;--line:#d8dee5;--acc:#2f5bff;--acc2:#0f9d7a;--hero:#0a1420;--mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d1620;--sf:#142130;--ink:#e8eef4;--mute:#97a7b7;--line:#263748;--acc:#7b9bff;--acc2:#3dd3a7;--hero:#070f19;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d1620;--sf:#142130;--ink:#e8eef4;--mute:#97a7b7;--line:#263748;--acc:#7b9bff;--acc2:#3dd3a7;--hero:#070f19;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 "IBM Plex Sans",system-ui,sans-serif;padding-bottom:env(safe-area-inset-bottom,0)}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1;letter-spacing:-.025em}
+a{color:inherit}:focus-visible{outline:3px solid var(--acc);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--hero) 92%,transparent);backdrop-filter:blur(10px);color:#e8eef4;padding-top:env(safe-area-inset-top,0)}
+nav .wrap{display:flex;align-items:center;gap:22px;height:60px;font-size:15px}
+nav b{font:800 18px "Bricolage Grotesque",sans-serif;margin-right:auto}
+nav a{text-decoration:none;opacity:.78}nav a:hover{opacity:1}
+nav a.c{background:var(--acc);color:#fff;opacity:1;padding:7px 16px;border-radius:9px;font-weight:500}
+nav button{background:none;border:1px solid #34475b;color:inherit;border-radius:9px;padding:4px 11px;cursor:pointer;font:inherit;font-size:14px}
+@media(max-width:900px){nav a.l{display:none}}
+.hero{background:var(--hero);color:#e8eef4;position:relative;overflow:hidden;padding:80px 0 112px;
+ background-image:radial-gradient(60% 80% at 85% 0%,#1b3d78 0,transparent 60%),linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:auto,44px 44px,44px 44px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:48px;align-items:center}
+@media(max-width:900px){.hero .wrap{grid-template-columns:1fr}.hero{padding:56px 0 92px}}
+.who{display:flex;align-items:center;gap:14px;margin-bottom:24px}
+.who img{width:64px;height:64px;border-radius:50%;object-fit:cover;border:2px solid #2c4560}
+.pill{display:inline-block;font-size:13.5px;border:1px solid #2c4560;border-radius:30px;padding:4px 14px;color:#9fb3c8}
+.pill i{display:inline-block;width:8px;height:8px;border-radius:50%;background:#3dd3a7;margin-right:8px;box-shadow:0 0 10px #3dd3a7}
+.hero h1{font-size:clamp(36px,5.6vw,66px);font-weight:800;letter-spacing:-.04em}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,#7b9bff,#3dd3a7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{color:#b4c2d1;font-size:19px;max-width:54ch;margin:22px 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:13px 24px;border-radius:11px;border:1.5px solid currentColor;text-decoration:none;font-weight:500;transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--acc);border-color:var(--acc);color:#fff}
+.hero small{display:block;margin-top:32px;color:#7f93a8;font-size:14.5px}
+.term{background:#0a1420;border:1px solid #223449;border-radius:14px;box-shadow:0 30px 80px rgba(0,0,0,.45);font-family:var(--mono);font-size:13.5px;overflow:hidden}
+.term .bar{display:flex;gap:7px;padding:11px 14px;background:#101d2e;border-bottom:1px solid #223449}
+.term .bar span{width:11px;height:11px;border-radius:50%;background:#2b3f57}
+.term pre{padding:18px 18px 22px;color:#c8d6e4;line-height:1.85;white-space:pre-wrap}
+.term .ln{opacity:0;animation:show .01s forwards}
+.term .ok{color:#3dd3a7}.term .dim{color:#6f8499}.term .cmd{color:#fff}
+@keyframes show{to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.term .ln{opacity:1;animation:none}html{scroll-behavior:auto}.btn:hover,.card:hover{transform:none}}
+section{padding:84px 0 8px}
+h2{font-size:clamp(28px,4vw,42px);margin-bottom:10px}
+.sub{color:var(--mute);max-width:62ch;margin-bottom:34px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-top:-62px;position:relative;z-index:2;box-shadow:0 18px 50px rgba(8,20,40,.14)}
+.stat{background:var(--sf);padding:22px 20px}
+.stat strong{display:block;font:800 34px/1 "Bricolage Grotesque",sans-serif;color:var(--acc);margin-bottom:6px}
+.stat span{color:var(--mute);font-size:14.5px;line-height:1.4;display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:20px}
+.card{background:var(--sf);border:1px solid var(--line);border-radius:16px;padding:26px;display:flex;flex-direction:column;transition:transform .18s,border-color .18s,box-shadow .18s}
+.card:hover{transform:translateY(-4px);border-color:var(--acc);box-shadow:0 16px 40px rgba(20,40,80,.12)}
+.card .k{font:500 12.5px var(--mono);color:var(--acc2);text-transform:uppercase;letter-spacing:.06em;margin-bottom:10px}
+.card h3{font-size:22px;margin-bottom:10px}
+.card p{color:var(--mute);font-size:16px}
+.card p+p{margin-top:8px}
+.card p b{color:var(--ink)}
+.why{margin-top:12px;font-size:15px;border-left:3px solid var(--acc2);padding-left:11px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:16px 0 18px}
+.tags span{font-size:12.5px;border:1px solid var(--line);border-radius:20px;padding:2px 11px;color:var(--mute)}
+.links{margin-top:auto;display:flex;gap:18px;flex-wrap:wrap}
+.card a.go{font-weight:500;text-decoration:none;color:var(--acc)}
+.card a.go:hover{text-decoration:underline}
+.case{border-top:3px solid var(--acc)}
+.res{margin-top:12px;font-weight:500;font-size:15px}
+.skills .card h3{font-size:19px;margin-bottom:0}
+.skills .tags{margin-bottom:0}
+.skills .tags span{color:var(--ink)}
+.tl{border-left:2px solid var(--line);margin-left:6px}
+.job{position:relative;padding:0 0 28px 28px}
+.job:before{content:"";position:absolute;left:-8px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--bg);border:3px solid var(--acc)}
+.job h3{font-size:20px}.job .m{color:var(--mute);font-size:15px;margin:2px 0 6px}.job p{color:var(--mute);font-size:16px}
+#gh{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:14px}
+#gh .pill2{background:var(--sf);border:1px solid var(--line);border-radius:12px;padding:10px 18px;text-decoration:none}
+#gh b{font:800 22px "Bricolage Grotesque",sans-serif;margin-right:6px}
+#repos a{display:flex;justify-content:space-between;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);text-decoration:none}
+#repos a:hover b{color:var(--acc)}#repos span{color:var(--mute);font-size:15px}
+.contact{background:var(--hero);color:#e8eef4;border-radius:22px;padding:52px 36px;margin:84px 0 0;background-image:radial-gradient(70% 120% at 100% 0%,#1b3d78 0,transparent 60%)}
+.contact h2{font-size:clamp(30px,4.5vw,46px)}.contact p{color:#b4c2d1;max-width:56ch;margin:10px 0 26px}
+footer{padding:36px 0 56px;color:var(--mute);font-size:14px}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><b>Newlin Anto</b>
+<a class="l" href="#projects">Projects</a><a class="l" href="#skills">Skills</a><a class="l" href="#experience">Experience</a><a class="l" href="#credentials">Certifications</a><a class="l" href="#github">GitHub</a><a class="l" href="/assets/resume/Resume.pdf" target="_blank" rel="noopener">Resume</a>
+<button id="theme" aria-label="Toggle light or dark theme">Theme</button><a class="c" href="#contact">Get in touch</a></div></nav>
 
-layout: wrapper
----
-
-{% include hero.html%}
-
-
-
-<div class="arrow"> 
-    <a href="#projects">
-        More About Me
-    <i class="fa-solid fa-angles-down"></i>
-    </a> 
+<header class="hero"><div class="wrap">
+<div>
+<div class="who"><img src="/assets/images/profile-image/avatar.jpeg" alt="Photo of Newlin Anto Marian C" width="64" height="64"><span class="pill"><i></i>Data Engineer · Open to full-time roles</span></div>
+<h1>I build data pipelines that <em>clean, test and deliver data</em></h1>
+<p class="lead">Hi, I am Newlin. I am a 2026 B.Tech Information Technology graduate who builds ETL and ELT pipelines with Python, PySpark, AWS, Snowflake and dbt. Below are three projects with the code behind them.</p>
+<div class="cta"><a class="btn p" href="#projects">See my projects</a><a class="btn" href="/assets/resume/Resume.pdf" target="_blank" rel="noopener">Download resume</a></div>
+<small>St. Xavier’s Catholic College of Engineering · Based in India · Available for Data Engineer roles</small>
 </div>
-{% include projects.html%}
-{% include skills.html%}
-{% include contact.html%}
+<div class="term" aria-hidden="true"><div class="bar"><span></span><span></span><span></span></div>
+<pre><span class="ln cmd" style="animation-delay:.4s">$ python ingest.py</span>
+<span class="ln ok" style="animation-delay:1.1s">✔ fetched   10 cities from Open-Meteo</span>
+<span class="ln ok" style="animation-delay:1.7s">✔ loaded    raw JSON into Snowflake</span>
+<span class="ln cmd" style="animation-delay:2.4s">$ dbt build</span>
+<span class="ln ok" style="animation-delay:3.0s">✔ staging   80 rows, duplicates removed</span>
+<span class="ln ok" style="animation-delay:3.6s">✔ tests     not_null, unique</span>
+<span class="ln ok" style="animation-delay:4.2s">✔ marts     dim_city, fct_daily_weather</span></pre></div>
+</div></header>
+
+<main class="wrap">
+<div class="stats rv">
+<div class="stat"><strong>3</strong><span>end-to-end data pipelines on GitHub</span></div>
+<div class="stat"><strong>10</strong><span>Indian cities of weather data loaded into Snowflake</span></div>
+<div class="stat"><strong>80</strong><span>clean rows per run after duplicate removal</span></div>
+<div class="stat"><strong>3</strong><span>data lake layers: Bronze, Silver and Gold</span></div>
+<div class="stat"><strong>4</strong><span>Gold datasets built on AWS with PySpark</span></div>
+</div>
+
+<section id="projects">
+<h2 class="rv">Projects</h2>
+<p class="sub rv">Each project covers the problem, how I built it and what it produces. The code is public, so you can read and run it.</p>
+<div class="grid">
+<article class="card case rv"><div class="k">ELT · Cloud warehouse</div><h3>Snowflake dbt Weather Pipeline</h3>
+<p><b>Problem:</b> raw weather data arrives as nested JSON that analysts cannot query directly.</p>
+<p><b>Build:</b> a Python script pulls 7 days of daily weather for 10 Indian cities from the Open-Meteo API and loads the raw JSON unchanged into Snowflake. A dbt staging model parses it with LATERAL FLATTEN and removes duplicates with ROW_NUMBER and QUALIFY.</p>
+<div class="res">Output: dim_city, fct_daily_weather and fct_monthly_summary, protected by dbt tests</div>
+<div class="tags"><span>Python</span><span>Snowflake</span><span>dbt Cloud</span><span>SQL</span><span>REST API</span></div>
+<div class="links"><a class="go" href="https://github.com/Newlin-Anto/Snowflake-DBT-Weather-Pipeline" target="_blank" rel="noopener">View code →</a><a class="go" href="/projects/01-weather-elt-pipeline/">Read the write-up →</a></div></article>
+
+<article class="card case rv"><div class="k">Cloud · Data lake</div><h3>End-to-End Data Pipeline on AWS</h3>
+<p><b>Problem:</b> raw employee and performance files needed cleaning and turning into reports.</p>
+<p><b>Build:</b> two PySpark pipelines on an Ubuntu EC2 instance read CSV files from an S3 Bronze layer through the s3a connector. They remove duplicates and nulls, enforce rules such as salary above 0 and ratings from 0 to 5, add bonus and salary-level columns, and write Silver and Gold layers in Parquet.</p>
+<div class="res">Output: four Gold datasets, including a department report</div>
+<div class="tags"><span>AWS EC2</span><span>Amazon S3</span><span>PySpark</span><span>Parquet</span><span>Linux</span></div>
+<div class="links"><a class="go" href="https://github.com/Newlin-Anto/End-to-End-Data-Engineering-Pipeline-on-AWS" target="_blank" rel="noopener">View code →</a><a class="go" href="/projects/02-aws-data-pipeline/">Read the write-up →</a></div></article>
+
+<article class="card case rv"><div class="k">Big data · Hadoop</div><h3>Healthcare ETL Pipeline</h3>
+<p><b>Problem:</b> raw healthcare records had duplicates, invalid billing amounts and inconsistent patient names.</p>
+<p><b>Build:</b> a modular PySpark pipeline, with separate extract, transform, process and load modules run from one driver script, reads CSV data from HDFS. It profiles the data, removes bad records and standardises names.</p>
+<div class="res">Output: patient, hospital and insurance datasets in Parquet on HDFS</div>
+<div class="tags"><span>PySpark</span><span>Hadoop HDFS</span><span>Python</span><span>Parquet</span><span>Linux</span></div>
+<div class="links"><a class="go" href="https://github.com/Newlin-Anto/Healthcare-ETL-Pipeline" target="_blank" rel="noopener">View code →</a><a class="go" href="/projects/03-healthcare-etl-pipeline/">Read the write-up →</a></div></article>
+</div>
+</section>
+
+<section id="skills" class="skills">
+<h2 class="rv">Skills</h2>
+<p class="sub rv">The tools I use for pipelines, from ingestion to the warehouse.</p>
+<div class="grid">
+<div class="card rv"><h3>Programming and query</h3><div class="tags"><span>Python</span><span>SQL</span></div></div>
+<div class="card rv"><h3>Big data</h3><div class="tags"><span>Apache Spark</span><span>PySpark</span><span>Hadoop</span><span>HDFS</span></div></div>
+<div class="card rv"><h3>Cloud (AWS)</h3><div class="tags"><span>EC2</span><span>S3</span><span>EMR</span><span>Athena</span><span>Redshift</span></div></div>
+<div class="card rv"><h3>Databases and warehousing</h3><div class="tags"><span>MySQL</span><span>Snowflake</span><span>Cassandra (CQL)</span></div></div>
+<div class="card rv"><h3>Workflow and streaming</h3><div class="tags"><span>Apache Airflow</span><span>Apache Kafka</span><span>dbt</span></div></div>
+<div class="card rv"><h3>Data engineering</h3><div class="tags"><span>ETL/ELT pipelines</span><span>Data cleaning and validation</span><span>Feature engineering</span><span>Medallion architecture</span></div></div>
+<div class="card rv"><h3>Formats and tools</h3><div class="tags"><span>Parquet</span><span>CSV</span><span>Linux (Ubuntu)</span><span>Git and GitHub</span></div></div>
+<div class="card rv"><h3>Ways of working</h3><div class="tags"><span>Agile</span><span>Scrum</span><span>Kanban</span><span>Waterfall</span></div></div>
+</div>
+</section>
+
+<section id="experience">
+<h2 class="rv">Experience and education</h2>
+<p class="sub rv">An internship in web development, then a degree focused on building data skills through projects.</p>
+<div class="tl">
+<div class="job rv"><h3>B.Tech, Information Technology</h3><div class="m">St. Xavier’s Catholic College of Engineering, Nagercoil · 2022 to 2026 · CGPA 7.07 / 10</div><p>Built three data engineering projects covering ELT, cloud data lakes and Hadoop.</p></div>
+<div class="job rv"><h3>Web Development Intern</h3><div class="m">CodeBind Technologies, Chennai · July 2024</div><p>Delivered responsive web pages with HTML, CSS and JavaScript, covering layout, user experience and dynamic content.</p></div>
+</div>
+</section>
+
+<section id="credentials">
+<h2 class="rv">Certifications</h2>
+<p class="sub rv">Courses that support the projects above.</p>
+<div class="grid">
+<div class="card rv"><div class="k">IBM · CognitiveClass.ai</div><h3>Python 101 for Data Science</h3></div>
+<div class="card rv"><div class="k">AWS Academy</div><h3>Graduate, Cloud Architecting</h3><p>Training badge.</p></div>
+</div>
+</section>
+
+<section id="github">
+<h2 class="rv">Open source on GitHub</h2>
+<p class="sub rv">A live view of my public profile, pulled straight from GitHub.</p>
+<div id="gh"><div class="pill2">Loading GitHub stats…</div></div><div id="repos"></div>
+</section>
+
+<section id="contact"><div class="contact rv">
+<h2>Let’s talk about a data engineering role</h2>
+<p>I am looking for an entry-level Data Engineer position. Send me a message, and I will reply with my availability.</p>
+<div class="cta"><a class="btn p" href="mailto:antonewlin04@gmail.com">antonewlin04@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/new-lin" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/Newlin-Anto" target="_blank" rel="noopener">GitHub</a><a class="btn" href="/assets/resume/Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></div>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="yr"></span> Newlin Anto Marian C</div></footer>
+
+<script>
+const GITHUB_USER="Newlin-Anto";
+document.getElementById("yr").textContent=new Date().getFullYear();
+const root=document.documentElement;
+try{const t=localStorage.getItem("theme");if(t)root.dataset.theme=t}catch(e){}
+document.getElementById("theme").onclick=()=>{const d=root.dataset.theme?root.dataset.theme==="dark":matchMedia("(prefers-color-scheme:dark)").matches;root.dataset.theme=d?"light":"dark";try{localStorage.setItem("theme",root.dataset.theme)}catch(e){}};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+(async()=>{const gh=document.getElementById("gh"),rp=document.getElementById("repos");
+try{const[u,r]=await Promise.all([fetch(`https://api.github.com/users/${GITHUB_USER}`).then(x=>x.ok?x.json():Promise.reject()),fetch(`https://api.github.com/users/${GITHUB_USER}/repos?per_page=100&sort=updated`).then(x=>x.ok?x.json():Promise.reject())]);
+const own=r.filter(x=>!x.fork&&x.name.toLowerCase()!==GITHUB_USER.toLowerCase()+".github.io"),stars=own.reduce((s,x)=>s+x.stargazers_count,0);
+gh.innerHTML=`<div class="pill2"><b>${u.public_repos}</b>public repos</div><div class="pill2"><b>${stars}</b>stars on my projects</div><a class="pill2" href="${esc(u.html_url)}" target="_blank" rel="noopener">View profile →</a>`;
+rp.innerHTML=own.sort((a,b)=>b.stargazers_count-a.stargazers_count||new Date(b.pushed_at)-new Date(a.pushed_at)).slice(0,6).map(x=>`<a href="${esc(x.html_url)}" target="_blank" rel="noopener"><div><b>${esc(x.name)}</b><br><span>${esc(x.description)}</span></div><span>${esc(x.language)} · ★ ${x.stargazers_count}</span></a>`).join("")
+}catch(e){gh.innerHTML=`<a class="pill2" href="https://github.com/${GITHUB_USER}?tab=repositories" target="_blank" rel="noopener">See all my repositories on GitHub →</a>`}})();
+</script>
+</body>
+</html>
